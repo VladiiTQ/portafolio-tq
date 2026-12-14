@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contacto | TQ Desarrollo Web - Vladimir Ramírez</title>
+  <title>Contacto | TQ Desarrollo Móvil y Web</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -12,6 +12,8 @@
       <span class="logo-badge">TQ</span>
       <span>Vladimir Ramírez</span>
     </a>
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-icon">&#9776;</label>
     <nav>
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -26,42 +28,32 @@
   <main>
     <h1>Contacto</h1>
     <section class="grid-contacto">
-      <div class="datos-contacto">
-        <img src="https://placehold.co/400x220/111827/ffffff?text=Mapa+Santa+Catarina+NL" alt="Mapa de ubicación en Santa Catarina, Nuevo León" class="img-mapa">
-        <h2>Mapa de Ubicación Google</h2>
-        <p>Dirección: Santa Catarina, Nuevo León, México</p>
-        <p>Correo: contacto@tqdesarrollo.mx</p>
-        <p>Teléfono: +52 (81) 8000-0000</p>
-      </div>
-
       <form class="formulario-contacto" action="#" method="post">
-        <div class="campo-grupo">
-          <label for="nombre">Nombre completo</label>
-          <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required>
-        </div>
-
-        <div class="campo-grupo">
-          <label for="correo">Correo electrónico</label>
-          <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
-        </div>
-
-        <div class="campo-grupo">
-          <label for="comentarios">Comentarios</label>
-          <textarea id="comentarios" name="comentarios" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
-        </div>
-
+        <input type="text" id="nombre" name="nombre" placeholder="Nombre completo" required>
+        <input type="email" id="correo" name="correo" placeholder="Correo electrónico" required>
+        <textarea id="comentarios" name="comentarios" rows="4" placeholder="Comentarios" required></textarea>
         <button type="submit" class="boton-primario">Enviar</button>
       </form>
+
+      <div class="media-contacto">
+        <video class="video-caja" controls poster="https://placehold.co/400x220/111827/ffffff?text=Video+Ubicacion+TQ">
+          <source src="presentacion.mp4" type="video/mp4">
+          Tu navegador no soporta la reproducción de video.
+        </video>
+        <div>
+          <a href="https://maps.google.com/?q=Santa+Catarina+Nuevo+Leon" target="_blank" class="enlace-ubicacion">Cómo llegar</a>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer>
     <div class="redes-sociales">
-      <a href="https://www.facebook.com" target="_blank">Facebook</a>
       <a href="https://www.instagram.com" target="_blank">Instagram</a>
+      <a href="https://www.facebook.com" target="_blank">Facebook</a>
     </div>
     <div>
-      <a href="contacto.html" class="boton-primario">Chat Directo</a>
+      <a href="contacto.html" class="boton-primario">Chat</a>
     </div>
   </footer>
 </body>
